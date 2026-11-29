@@ -1,10 +1,10 @@
-[← Capítulo 5](05-semana-04-circuitos-aritmeticos.md) · [Índice](../README.md) · [Capítulo 7 →](07-proyecto-integrador.md)
+← Capítulo 5](05-semana-04-circuitos-aritmeticos.md) · [Índice](../README.md) · [Capítulo 7 →](07-proyecto-integrador.md)
 
 # 6 · Selección y codificación de datos
 
 **Unidad 1 · Semana 5** — *Decodificador, codificador, multiplexor (MUX), demultiplexor (DEMUX) y decodificador BCD a 7 segmentos.*
 
-> 📌 **Alcance de este resumen.** Recoge únicamente el contenido teórico y técnico de la semana. No incluye actividades de aula (talleres, tickets de salida, dinámicas en parejas ni cronogramas de laboratorio). Todos los **ejemplos resueltos son originales** de este libro y no provienen de las diapositivas; se marcan con 🧪.
+> 📌 **Alcance.** Resumen teórico y técnico de la semana. Los ejemplos resueltos (🧪) son propios y no están en las diapositivas.
 
 ## 🎯 Objetivo
 
@@ -96,6 +96,8 @@ $$\textbf{Decodificador + OR = cualquier función lógica}$$
 > 🧪 **Ejemplo resuelto 6.2 — leer las salidas del 138**
 > Si `CBA = 110` (el 6) y el chip está habilitado: `Y6' = 0` y `Y0', Y1', Y2', Y3', Y4', Y5', Y7' = 1`.
 > Es decir, el patrón `Y7'…Y0'` = `1011 1111`.
+
+> 🖼️ **Figura sugerida:** esquema del 74LS138 con sus entradas `A, B, C`, las tres habilitaciones a la izquierda y las salidas `Y0'…Y7'` a la derecha (se puede dibujar en Logisim-evolution o tomar de la hoja de datos).
 
 ### Las habilitaciones: el interruptor general
 
@@ -260,6 +262,8 @@ Entra un número en **BCD** (4 bits `DCBA`) y se encienden los segmentos `a…g`
       ─────
         d
 ```
+
+> 🖼️ **Figura sugerida:** display de 7 segmentos con los segmentos `a…g` rotulados y, al lado, los dígitos 0–9 dibujados.
 
 Tabla de verdad *(1 = segmento encendido, cátodo común)*:
 
@@ -433,11 +437,11 @@ flowchart LR
 > 4. El 47 recibe `DCBA = 0011` (`D` se fija en 0, pues el 148 solo entrega 3 bits).
 > 5. Como el display es de **ánodo común**, el 47 pone en **0** los segmentos `a, b, c, d, g` y el display muestra **3**.
 
-> 🔎 **Por qué se cuida cada inversión:** el 148 invierte el número, el 47 enciende con 0 y el 138 entrega salidas activas en bajo. Antes de medir en el laboratorio conviene **predecir** el nivel esperado en cada punto.
+> 🔎 **Por qué se cuida cada inversión:** el 148 invierte el número, el 47 enciende con 0 y el 138 entrega salidas activas en bajo. Antes de medir conviene **predecir** el nivel esperado en cada punto.
 
 ---
 
-## 6.9 Errores típicos y buenas prácticas de montaje
+## 6.9 Errores típicos al usar estos integrados
 
 | Tema | Qué recordar |
 |---|---|
@@ -474,24 +478,9 @@ flowchart LR
 
 ---
 
-## 6.11 Preguntas de autoestudio *(propias; no son actividades de clase)*
+## 6.11 🤖 Declaración de uso de inteligencia artificial
 
-1. Un decodificador de 4 a 16, ¿cuántas salidas activas tiene en cada instante? → **Una**.
-2. ¿Cuántas selecciones necesita un MUX 16:1? → **4** (2⁴ = 16).
-3. Un 74LS138 con `CBA = 101` y `G2A' = 1`: ¿qué valen sus salidas? → **Todas 1** (deshabilitado).
-4. ¿Qué MUX necesito para una función de 5 variables sin simplificar? → Uno de **16 entradas** (4 selecciones + la quinta variable como residual).
-
----
-
-## 6.12 🤖 Declaración de uso de inteligencia artificial
-
-> **Herramienta:** Claude (Anthropic), asistente de IA conversacional.
-> **Uso en este capítulo:** (1) síntesis y reorganización del contenido de las diapositivas de la semana 5; (2) redacción de **ejemplos originales** (los marcados con 🧪, la función `H`, la función `P`, los dígitos 7-8-9, el cálculo de resistencia y la botonera); (3) diagramas en Mermaid y formato Markdown.
-> **Contenido que NO proviene de la IA:** las diapositivas y la teoría base pertenecen al Ing. Luis Darío Sinche Cueva (UNL).
-> **Verificación:** los ejemplos numéricos se comprueban con la tabla de verdad de cada función (ver las comprobaciones dentro de cada ejemplo).
-> **Responsable del texto final:** Josselyn Tatiana Cale Cale.
-
-> ✏️ *Ajusta esta declaración a lo que realmente hiciste (por ejemplo, qué revisaste o corregiste tú) y a la plantilla que exija la rúbrica del EVA.*
+Se usó **Claude (Anthropic)**, un asistente de IA, únicamente como apoyo para elaborar **ejemplos** y para recibir **orientación sobre cómo realizar las imágenes** de este documento.
 
 ---
 
