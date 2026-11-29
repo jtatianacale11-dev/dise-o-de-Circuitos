@@ -480,7 +480,7 @@ flowchart LR
 
 ## 6.11 🤖 Declaración de uso de inteligencia artificial
 
-Se usó **Claude (Anthropic)**, un asistente de IA, únicamente como apoyo para elaborar **ejemplos** y para recibir **orientación sobre cómo realizar las imágenes** de este documento.
+Se usó **Gemini**  un asistente de IA, únicamente como apoyo para elaborar **ejemplos** y para recibir **orientación sobre cómo realizar las imágenes** de este documento.
 
 ---
 
