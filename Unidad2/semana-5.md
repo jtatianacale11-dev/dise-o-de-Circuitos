@@ -1,4 +1,4 @@
-← Capítulo 5](05-semana-04-circuitos-aritmeticos.md) · [Índice](../README.md) · [Capítulo 7 →](07-proyecto-integrador.md)
+ [Índice](../README.md) · [Capítulo 7 →](07-proyecto-integrador.md)
 
 # 6 · Selección y codificación de datos
 
