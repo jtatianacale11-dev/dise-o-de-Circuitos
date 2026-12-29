@@ -210,7 +210,9 @@ $$t_H = 0{,}693\,(R_1+R_2)\,C \qquad t_L = 0{,}693\,R_2\,C \qquad f = \frac{1{,}
 
 ## 7.9 🤖 Declaración de uso de inteligencia artificial
 
-Se usó **Claude**, un asistente de IA, para redactar este resumen y sus diagramas a partir de las diapositivas de clase.
+
+Se usó **Gemini**  un asistente de IA, únicamente como apoyo para elaborar **ejemplos** y para recibir **orientación sobre cómo realizar las imágenes** de este documento.
+
 
 ---
 
