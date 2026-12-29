@@ -1,4 +1,4 @@
- [Índice](../README.md) · [Capítulo 7 →](07-proyecto-integrador.md)
+ [Índice](../README.md) · [semana-7.md →]
 
 # 6 · Selección y codificación de datos
 
